@@ -203,9 +203,8 @@ greenwood.enroll("Class of '26", student_1)
 greenwood.enroll("Class of '26", student_2)
 
 greenwood.school_info()
-'''
+
 student_3 = Student ("Matt", 18, {"english":99, "science":95})
 student_3.add_grade("math", 99)
-greenwood.enroll("Class of '27", student_3)
+greenwood.enroll("Class of '26", student_3)
 greenwood.school_info()
-'''
